@@ -4,7 +4,7 @@ I direct AI coding agents (mostly Claude Code) to build, test and run real syste
 
 The model does the typing. My job is the harness around it: what it remembers, what it's allowed to touch, and how its output gets checked before anyone relies on it.
 
-**Portfolio with videos:** https://homeserver.tail923c58.ts.net/pilot/
+**Portfolio:** https://homeserver.tail923c58.ts.net/souk/ (every project, with screenshots and videos)
 
 ### Work
 
