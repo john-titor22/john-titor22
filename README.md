@@ -4,11 +4,11 @@ I direct AI coding agents (mostly Claude Code) to build, test and run real syste
 
 The model does the typing. My job is the harness around it: what it remembers, what it's allowed to touch, and how its output gets checked before anyone relies on it.
 
-**Portfolio:** https://homeserver.tail923c58.ts.net/souk/ (every project, with screenshots and videos)
+**Portfolio:** https://john-titor22.github.io/ (every project, with screenshots and videos)
 
 ### Work
 
-- **[polymarket-watch](https://github.com/john-titor22/polymarket-watch)**: finds insider-looking bets on Polymarket. Wallet fingerprints, funding traces on Polygon, alerts on Telegram, and a **[public track record](https://homeserver.tail923c58.ts.net/pilot/record/)** that counts the losses too. Backtest: ranks the Maduro-raid wallet (later charged by the DOJ) first at 95/100. Code decides the facts, a local LLM writes the sentences.
+- **[polymarket-watch](https://github.com/john-titor22/polymarket-watch)**: finds insider-looking bets on Polymarket. Wallet fingerprints, funding traces on Polygon, alerts on Telegram, and a **[public track record](https://john-titor22.github.io/polymarket-record/)** that counts the losses too. Backtest: ranks the Maduro-raid wallet (later charged by the DOJ) first at 95/100. Code decides the facts, a local LLM writes the sentences.
 - **[AgentBus #493](https://github.com/StaysUp/agentbus/pull/493)** (open source, Go, merged): "always allow" on `python scripts/x.py` also allowed `python -c` with any code. Found it, filed [#492](https://github.com/StaysUp/agentbus/issues/492), fixed it with a test that fails before the fix.
 - **[clipper](https://github.com/john-titor22/clipper)**: long video to vertical captioned clips. Transcribes, scores moments, follows faces, burns captions, and learns from Keep/Reject.
 - **[shops](https://github.com/john-titor22/shops)**: multi-store cash-on-delivery engine. One codebase, many stores (Arabic RTL / French), one order admin.
