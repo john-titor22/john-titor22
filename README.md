@@ -1,6 +1,6 @@
 ### hey, I'm Youssef 👋
 
-Marrakech. I build things with AI agents and keep them running on an old laptop turned server.
+Marrakech. I build things with AI agents and run them on my own small server.
 
 Lately:
 
