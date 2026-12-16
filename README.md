@@ -1,6 +1,6 @@
 ## Youssef Benghazala
 
-I direct AI coding agents (mostly Claude Code) to build, test and run real systems, and I check their work. Self-taught, based in Marrakech (UTC+0), open to remote roles.
+I direct AI coding agents (mostly Claude Code) to build, test and run real systems, and I check their work. Three years of engineering school (UIR, 2020–2023), self-taught in AI since; based in Marrakech (UTC+0), open to remote roles.
 
 The model does the typing. My job is the harness around it: what it remembers, what it's allowed to touch, and how its output gets checked before anyone relies on it.
 
